@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+build/
+dist/
+build-appimage/
+*.AppImage
+*.backup
+*.backup-*
+*-backup*

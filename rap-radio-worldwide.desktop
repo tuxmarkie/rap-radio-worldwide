@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Rap Radio Worldwide
+Comment=Discover and listen to rap and hip-hop radio stations
+Exec=python3 /path/to/rap-radio-worldwide/main.py
+Icon=rap-radio-worldwide
+Terminal=false
+Categories=AudioVideo;Audio;Player;
