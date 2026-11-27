@@ -208,7 +208,7 @@ class MainWindow(QMainWindow):
 
         creator = QLabel(
             "Created by Mark Griffiths\n"
-            "Contact: rapradioworldwide@gmail.com"
+            "Contact: tuxmarkie@gmail.com"
         )
         creator.setAlignment(Qt.AlignmentFlag.AlignCenter)
         creator.setWordWrap(True)
